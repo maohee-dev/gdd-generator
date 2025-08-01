@@ -1,0 +1,6 @@
+{
+  "name": "Memetic Surge: GDD Generator",
+  "description": "Generate a unique Game Design Document for your own survival shmup. Describe your core idea, and let AI flesh out the mechanics, enemies, and style.",
+  "requestFramePermissions": [],
+  "prompt": ""
+}
